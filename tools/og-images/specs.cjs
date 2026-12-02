@@ -10,6 +10,10 @@
 //   ph       { left, top, width } para acertar a foto se a frente do carro ficar tapada pelo painel
 // O og:image do TVDE (og-carros-usados-tvde-2026-v2.jpg) foi feito à mão antes deste gerador e não está aqui.
 module.exports = [
+  { slug: 'autonomia-carro-eletrico-inverno', layout: 'G', photo: '7724762318', car: 'Cupra Born',
+    eyebrow: 'GUIA DE COMPRA', h1: 'Elétrico<br>no inverno:<br><em>quantos km faz?</em>',
+    tag: 'Calcule a autonomia no seu percurso' },
+
   { slug: 'perguntar-ao-maps-google-maps-portugal', layout: 'D', photo: '7724711666', car: 'Peugeot e-208 GT Line',
     eyebrow: 'ATUALIDADE · GOOGLE MAPS', h1: 'O Google Maps<br><em>já responde</em>',
     tag: 'Perguntar ao Maps chegou a Portugal', chip: 'LER O ARTIGO', sticker: ['EM PORTUGAL DESDE', '16 NOV'] },
